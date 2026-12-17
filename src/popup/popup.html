@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Deck Helper</title>
+  <style>
+    body { margin: 0; width: 440px; min-height: 300px; background: #17181c; color: #e8e6e3; font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .paste { padding: 14px 16px; }
+    h1 { font-size: 15px; margin: 0 0 6px; }
+    p { color: #a4a7b0; margin: 0 0 10px; font-size: 12px; }
+    textarea { width: 100%; height: 220px; box-sizing: border-box; background: #20222a; color: #e8e6e3; border: 1px solid #343743; border-radius: 6px; padding: 8px; font: 12px ui-monospace, monospace; }
+    .actions { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+    button { background: #3d5afe; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; font: 600 13px system-ui; cursor: pointer; }
+    .idx { margin-top: 12px; color: #a4a7b0; font-size: 12px; }
+    .idx a { margin-left: 6px; }
+    .opt { display: flex; gap: 6px; align-items: center; margin-top: 12px; color: #a4a7b0; font-size: 12px; }
+    a { color: #8d919b; font-size: 12px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="paste" id="paste">
+    <h1>Deck Helper</h1>
+    <p>On a deck page on Mythic Tools, Archidekt or Moxfield, use the Deck Helper button at the bottom right. For any other deck, paste the list here, with the commander under a "Commander" line or marked *CMDR*.</p>
+    <textarea id="list" placeholder="Commander&#10;1 Kefka, Court Mage&#10;&#10;Deck&#10;1 Sol Ring&#10;1 Arcane Signet&#10;…"></textarea>
+    <div class="actions"><a id="clear">Clear card cache</a><button id="go">Analyze</button></div>
+    <div class="idx" id="idx">Card role index: checking…</div>
+    <label class="opt"><input type="checkbox" id="auto"> Show our score card on Mythic Tools decks that aren't Smart Decks</label>
+  </div>
+  <div id="out"></div>
+  <script src="../core/scryfall.js"></script>
+  <script src="../core/parse.js"></script>
+  <script src="../core/classify.js"></script>
+  <script src="../core/math.js"></script>
+  <script src="../core/analyze.js"></script>
+  <script src="../content/sources.js"></script>
+  <script src="../ui/panel.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

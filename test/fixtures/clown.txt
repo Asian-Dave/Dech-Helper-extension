@@ -1,0 +1,106 @@
+// Copied from the Clown deck on Mythic Tools (2026-12-17). Commander assumed: Kefka, Court Mage.
+// Mythic+ reference scores: Overall 70, Power 61, Mana Health 74, Deck Health 83
+// Mana checks: Land Count 52, Color Balance 90, Commander Cast 83, Ramp 82, Tap Lands 48, Colorless Lands 88, Fetch Targets 100
+// Power metrics: AMV 3.0 (25), Tutors 3 (30), Combos 0, Interaction 7 = 2 counters + 5 removal (35), Fast mana 2 (25)
+// Opening hand 3-4 lands: 37%, after free mulligan 60%. Land drops with 3 starting lands: T4 68%, T5 38%, T6 18%.
+Commander
+1 Kefka, Court Mage // Kefka, Ruler of Ruin
+
+Deck
+1 Kefka, Court Mage // Kefka, Ruler of Ruin
+1 Baleful Strix
+1 Black Waltz No. 3
+1 Bone Miser
+1 Dauthi Voidwalker
+1 Displacer Kitten
+1 Fear of Burning Alive
+1 Fear of Missing Out
+1 Gogo, Master of Mimicry
+1 Harmonic Prodigy
+1 Hecteyes
+1 Kefka, Dancing Mad
+1 Kroxa, Titan of Death's Hunger
+1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied
+1 Necrogoyf
+1 Purphoros, God of the Forge
+1 Sakashima of a Thousand Faces
+1 Sepulchral Primordial
+1 Syr Konrad, the Grim
+1 Thassa, Deep-Dwelling
+1 Vivi Ornitier
+1 Y'shtola Rhul
+1 An Offer You Can't Refuse
+1 Counterspell
+1 Dark Ritual
+1 Deadly Rollick
+1 Deflecting Swat
+1 Entomb
+1 Espers to Magicite
+1 Essence Flux
+1 Feign Death
+1 Ghostly Flicker
+1 Laughing Mad
+1 Overkill
+1 Pull from Tomorrow
+1 Unexpected Windfall
+1 Damnation
+1 Demonic Counsel
+1 Diabolic Intent
+1 Electroduplicate
+1 Faithless Looting
+1 Feed the Swarm
+1 Heat Shimmer
+1 Memories Returning
+1 Molten Duplication
+1 Poison the Waters
+1 Ponder
+1 Reanimate
+1 Rise of the Dark Realms
+1 Twinflame
+1 Arcane Signet
+1 Brotherhood Regalia
+1 Conjurer's Closet
+1 Geth's Grimoire
+1 Monument to Endurance
+1 Sol Ring
+1 Swiftfoot Boots
+1 Talisman of Creativity
+1 Talisman of Dominance
+1 Talisman of Indulgence
+1 Thought Vessel
+1 Bloodchief Ascension
+1 Liliana's Caress
+1 Megrim
+1 Mystic Remora
+1 Painful Quandary
+1 Propaganda
+1 Waste Not
+1 Badlands
+1 Blazemire Verge
+1 Blood Crypt
+1 Bloodstained Mire
+1 Command Tower
+1 Dimir Aqueduct
+1 Exotic Orchard
+1 Gloomlake Verge
+1 Graven Cairns
+2 Island
+1 Izzet Boilerworks
+2 Mountain
+1 Myriad Landscape
+1 Polluted Delta
+1 Rakdos Carnarium
+1 Reliquary Tower
+1 Riverpyre Verge
+1 Scalding Tarn
+1 Smoldering Marsh
+1 Steam Vents
+1 Sulfurous Springs
+1 Sunken Hollow
+1 Sunken Ruins
+2 Swamp
+1 Underground River
+1 Underground Sea
+1 Volcanic Island
+1 Watery Grave
+1 Xander's Lounge

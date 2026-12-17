@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- Renders the panel outside the extension: python3 -m http.server 8766 in the project root, open /test/ui.html -->
+<html><head><meta charset="utf-8"><title>Deck Helper panel test</title>
+<style>body{margin:0;background:#0d0e11} #wrap{width:420px;margin-left:auto;min-height:100vh}</style></head>
+<body><div id="wrap"></div>
+<script src="../src/core/scryfall.js"></script>
+<script src="../src/core/parse.js"></script>
+<script src="../src/core/classify.js"></script>
+<script src="../src/core/math.js"></script>
+<script src="../src/core/insights.js"></script>
+<script src="../src/core/analyze.js"></script>
+<script src="../src/core/manabase.js"></script>
+<script src="../src/ui/panel.js"></script>
+<script src="../src/ui/modal.js"></script>
+<script>
+(async () => {
+  const mem = {};
+  // 'meta' comes from a file written by `node test/meta.mjs clown --save` (EDHREC has no CORS for pages).
+  const cache = { get: async (ks) => Object.fromEntries(ks.filter((k) => k in mem).map((k) => [k, mem[k]])), set: async (o) => Object.assign(mem, o) };
+  const send = async (msg) => msg.type === 'meta' ? fetch('fixtures/clown.meta.json').then((r) => r.json())
+    : msg.type === 'landPool' ? MSD.scryfall.landPool(msg.colors, { fetch: (u, o) => fetch(u, o), cache })
+    : MSD.scryfall.fetchCards(msg.names, {
+    fetch: (u, o) => fetch(u, o),
+    cache: { get: async (ks) => Object.fromEntries(ks.filter((k) => k in mem).map((k) => [k, mem[k]])), set: async (o) => Object.assign(mem, o) },
+    onProgress: (t) => MSD.ui.onProgress?.(t),
+  });
+  const host = document.getElementById('wrap').attachShadow({ mode: 'open' });
+  const style = document.createElement('style'); style.textContent = MSD.ui.CSS;
+  const panel = document.createElement('div'); panel.className = 'msd';
+  host.append(style, panel);
+  // Mythic-style deck: no commander section, commander listed twice among the cards.
+  const text = await fetch('fixtures/clown.txt').then((r) => r.text());
+  const parsed = MSD.parseDecklist(text);
+  const deck = MSD.normalizeDeck({ title: 'Clown (test)', commanders: [], entries: [...parsed.entries, { name: parsed.commanders[0], qty: 1 }] });
+  try {
+    const state = await MSD.ui.mount(panel, deck, { send });
+    // The score card that replaces Mythic's locked gauges, shown top left.
+    const bh = document.createElement('div'); bh.style.cssText = "position:fixed;left:40px;top:40px;background:#0f0f0f;padding:16px;border-radius:12px";
+    document.body.append(bh);
+    const bs = bh.attachShadow({ mode: 'open' }); const st = document.createElement('style'); st.textContent = MSD.ui.BADGE_CSS;
+    bs.append(st, MSD.ui.badge(state.result, { onOpen: (tab) => MSD.modal.open(state, { tab }) }));
+    window.__state = state;
+    document.title = 'done';
+  }
+  catch (e) { panel.textContent = 'ERROR ' + e.stack; document.title = 'error'; }
+})();
+</script></body></html>

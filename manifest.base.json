@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "name": "Deck Helper",
+  "version": "1.0.0",
+  "description": "Commander deck analysis for the Mythic Tools website: mana health, deck health, power, themes and manabase suggestions.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.scryfall.com/*",
+    "https://archidekt.com/*",
+    "https://api2.moxfield.com/*",
+    "https://json.edhrec.com/*",
+    "https://backend.commanderspellbook.com/*"
+  ],
+  "action": {
+    "default_title": "Deck Helper",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mythic.tools/*",
+        "https://archidekt.com/*",
+        "https://www.archidekt.com/*",
+        "https://moxfield.com/*",
+        "https://www.moxfield.com/*"
+      ],
+      "js": [
+        "core/scryfall.js",
+        "core/parse.js",
+        "core/classify.js",
+        "core/math.js",
+        "core/insights.js",
+        "core/analyze.js",
+        "core/manabase.js",
+        "content/sources.js",
+        "ui/panel.js",
+        "ui/modal.js",
+        "content/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "homepage_url": "https://github.com/Asian-Dave/Dech-Helper-extension"
+}

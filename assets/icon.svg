@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- "Stack" by Delapouite (https://game-icons.net/1x1/delapouite/stack.html), CC BY 3.0
+       (https://creativecommons.org/licenses/by/3.0/). Changes: recolored, placed on a rounded tile. -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cc5f2"/><stop offset="1" stop-color="#3b82d6"/></linearGradient></defs>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#17181c"/>
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="4"/>
+  <path transform="translate(82 82) scale(0.68)" fill="url(#g)" d="M256 18.365 50.14 136 256 253.635 461.86 136 256 18.365zm-154 168L50.14 216 256 333.635 461.86 216 410 186.365l-154 88-154-88zm0 80L50.14 296 256 413.635 461.86 296 410 266.365l-154 88-154-88zm0 80L50.14 376 256 493.635 461.86 376 410 346.365l-154 88-154-88z"/>
+</svg>
